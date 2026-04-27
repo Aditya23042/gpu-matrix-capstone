@@ -1,0 +1,25 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+gpu_env/
+venv/
+.venv/
+env/
+
+# Jupyter notebooks (if any)
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
+
+# Generated benchmark output (keep the sample CSV but not personal runs)
+# Comment the line below if you want to track your own results
+# benchmark_results.csv

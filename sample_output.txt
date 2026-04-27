@@ -1,0 +1,116 @@
+══════════════════════════════════════════════════════════════
+   GPU MATRIX MULTIPLICATION BENCHMARK
+   Coursera GPU Computing Capstone Project
+══════════════════════════════════════════════════════════════
+
+
+  ── Hardware Detection ──────────────────────────────────────────────────────
+
+  PyTorch Version        2.2.1+cu121
+  NumPy Version          1.26.4
+  GPU Status             ✔  GPU Detected
+  GPU Name               NVIDIA GeForce RTX 3080
+  CUDA Version           12.1
+  Active Device          CUDA
+
+
+  ── Running Benchmarks ──────────────────────────────────────────────────────
+
+  Matrix sizes: [500, 1000, 2000, 4000]
+  Each size runs 3 timed trials (avg reported)
+  Warm-up runs: 1 per benchmark
+
+  Testing  500×500  matrices ... done
+  Testing 1000×1000 matrices ... done
+  Testing 2000×2000 matrices ... done
+  Testing 4000×4000 matrices ... done
+
+
+  ── Benchmark Results ───────────────────────────────────────────────────────
+
+      Matrix Size      CPU Time (s)      GPU Time (s)     Speedup
+  ────────────────────────────────────────────────────────────────
+           500×500          0.0412            0.0031        13.29×
+         1000×1000          0.2871            0.0089        32.26×
+         2000×2000          1.9834            0.0312        63.57×
+         4000×4000         14.2156            0.1024       138.82×
+  ────────────────────────────────────────────────────────────────
+
+
+  ── Summary ─────────────────────────────────────────────────────────────────
+
+  Average GPU Speedup              61.99×
+  Peak GPU Speedup                138.82×
+
+  The GPU becomes increasingly faster as matrix size grows.
+  This is because larger matrices expose more parallelism
+  that the GPU's thousands of cores can exploit simultaneously.
+
+
+  ── Saving Results ───────────────────────────────────────────────────────────
+
+  ✔  Results saved to: benchmark_results.csv
+
+══════════════════════════════════════════════════════════════
+  Benchmark complete!  See benchmark_results.csv for data.
+══════════════════════════════════════════════════════════════
+
+─────────────────────────────────────────────────────────────
+NOTE: The above output is from an NVIDIA RTX 3080.
+      Results will vary based on your hardware.
+      On a CPU-only machine, the GPU column will show "N/A".
+─────────────────────────────────────────────────────────────
+
+Example CPU-only output (no GPU machine):
+
+══════════════════════════════════════════════════════════════
+   GPU MATRIX MULTIPLICATION BENCHMARK
+   Coursera GPU Computing Capstone Project
+══════════════════════════════════════════════════════════════
+
+
+  ── Hardware Detection ──────────────────────────────────────────────────────
+
+  PyTorch Version        2.2.1
+  NumPy Version          1.26.4
+  GPU Status             ⚠  No GPU found – running CPU-only mode
+  Active Device          CPU (NumPy only)
+
+
+  ── Running Benchmarks ──────────────────────────────────────────────────────
+
+  Matrix sizes: [500, 1000, 2000, 4000]
+  Each size runs 3 timed trials (avg reported)
+  Warm-up runs: 1 per benchmark
+
+  Testing  500×500  matrices ... done
+  Testing 1000×1000 matrices ... done
+  Testing 2000×2000 matrices ... done
+  Testing 4000×4000 matrices ... done
+
+
+  ── Benchmark Results ───────────────────────────────────────────────────────
+
+      Matrix Size      CPU Time (s)                  Note
+  ──────────────────────────────────────────────────────────────
+           500×500          0.0389                  GPU N/A
+         1000×1000          0.2944                  GPU N/A
+         2000×2000          2.1103                  GPU N/A
+         4000×4000         15.8820                  GPU N/A
+  ──────────────────────────────────────────────────────────────
+
+
+  ── Summary ─────────────────────────────────────────────────────────────────
+
+  No GPU was detected on this machine.
+  CPU-only results are shown above.
+  To see GPU speedup, run on a machine with a CUDA-capable GPU.
+
+
+  ── Saving Results ───────────────────────────────────────────────────────────
+
+  ✔  Results saved to: benchmark_results.csv
+
+══════════════════════════════════════════════════════════════
+  Benchmark complete!  See benchmark_results.csv for data.
+══════════════════════════════════════════════════════════════

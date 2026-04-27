@@ -1,0 +1,21 @@
+# ─────────────────────────────────────────────────────────
+#  GPU Matrix Multiplication Benchmark – Requirements
+#  Install with:  pip install -r requirements.txt
+# ─────────────────────────────────────────────────────────
+
+# Core scientific computing (CPU matrix math)
+numpy>=1.24.0
+
+# GPU acceleration via PyTorch
+# For CUDA 12.x GPU (most common modern NVIDIA GPU):
+#   pip install torch --index-url https://download.pytorch.org/whl/cu121
+#
+# For CUDA 11.8:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu118
+#
+# For CPU-only (no GPU) or Apple Silicon:
+#   pip install torch
+#
+# The line below installs the CPU version for broad compatibility.
+# Replace with the CUDA command above if you have an NVIDIA GPU.
+torch>=2.0.0
